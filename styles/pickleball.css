@@ -234,6 +234,14 @@ h2.coach-heading {
   text-align: left;
   background-color: #f1f1f1;/* off white */
 }
+.paragrath-pball-copy {
+  margin: 10px auto;/* this centers the heading horizontally */
+  text-align: left;
+  color: #000000;/* text colour for h1 heading */
+  height: auto;
+  background-color: #f1f1f1;/* off white */
+  padding: 5px;
+}
 /* POPUP CSS - STYLES FOR POPUP CONTENT */
 /* popup does not scroll */
 
