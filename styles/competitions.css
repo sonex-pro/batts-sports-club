@@ -74,7 +74,7 @@ h1, h2, p {
   font-size: 0.9rem;
   line-height: 1.2rem;
   text-align: left;
-  width: 50%;
+  width: 42%;
 }
 
 /* Right side */
@@ -166,6 +166,7 @@ h1, h2, p {
   .card-left {/* text size made in div block */
     font-size: 1rem;
     line-height: 1.3rem;
+    width: 50%;
   
   }
 
@@ -185,6 +186,9 @@ h1, h2, p {
     .card-left p {
     padding-left: 15px;
   }
+  .card-left {
+    width: 50%;
+  }
   
 }
 
@@ -198,6 +202,9 @@ h1, h2, p {
   }
   .card-image {
     width: 180px;
+  }
+  .card-left {
+    width: 50%;
   }
 
 
