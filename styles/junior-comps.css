@@ -46,6 +46,18 @@ main {
   gap: 1rem;
   width: 100%;
   margin-top: 0.4rem;
+  margin-bottom: 1.5rem;
+  padding: 6px;
+  box-sizing: border-box;
+}
+.section2 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1rem;
+  width: 100%;
+  margin-top: 0.4rem;
   margin-bottom: 1rem;
   padding: 6px;
   box-sizing: border-box;
@@ -66,8 +78,6 @@ main {
 .card-text-1 {
   width: 320px;
   height: 453px;
-  font-family: 'Merriweather', serif;
-  font-weight: 700;
   font-size: 1.1rem;
   line-height: 1.6;
   text-align: left;
@@ -76,6 +86,16 @@ main {
 .card-text-2 {
   width: 330px;
   height: auto;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  text-align: left;
+  padding:5px;
+}
+.card-text-entry-form {
+  width: 200px;
+  height: auto;
+  font-size: 1.1rem;
+  line-height: 1.6;
   text-align: left;
   padding:5px;
 }
