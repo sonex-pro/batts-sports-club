@@ -37,13 +37,13 @@ main {
   font-weight: bold;
 }
 
-/* === PAGE SECTION 1 === */
+/* === PAGE SECTION 1, IS ALSO THE CARD FLEX WRAPPER === */
 .section1 {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   align-items: flex-start;
-  gap: 0.8rem;
+  gap: 1rem;
   width: 100%;
   margin-top: 0.4rem;
   margin-bottom: 1rem;
@@ -64,8 +64,12 @@ main {
   transition: opacity 0.6s ease, transform 0.6s ease;
 }
 .card-text-1 {
-  width: 330px;
+  width: 320px;
   height: 453px;
+  font-family: 'Merriweather', serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+  line-height: 1.6;
   text-align: left;
   padding:5px;
 }
