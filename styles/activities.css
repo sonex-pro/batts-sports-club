@@ -53,17 +53,18 @@ body {
   display: block;
   padding: 4px 5px;
   margin-bottom: 20px;
-  width: 40%;
+  width: 55%;
   height: auto;
+  text-decoration: none;
   font-family: 'Roboto', sans-serif;
   font-weight: 500;
-  font-size: 0.9rem;
+  font-size: 1rem;
   line-height: 1.2rem;
   text-align: center;
   color: #ffffff;
   background-color: black;
   border-radius: 8px;
-  border: 1px solid #ffffff;
+  border: 2px solid #ffffff;
   transition: transform 0.3s ease; /* Adds a smooth jump hover effect */
 }
 

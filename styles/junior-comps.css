@@ -76,7 +76,7 @@ main {
   transition: opacity 0.6s ease, transform 0.6s ease;
 }
 .card-text-1 {
-  width: 320px;
+  width: 315px;
   height: 453px;
   font-size: 1.1rem;
   line-height: 1.6;
@@ -84,20 +84,53 @@ main {
   padding:5px;
 }
 .card-text-2 {
-  width: 330px;
+  width: 315px;
   height: auto;
   font-size: 1.1rem;
   line-height: 1.6;
   text-align: left;
   padding:5px;
 }
-.card-text-entry-form {
-  width: 200px;
+.entry-form-wrapper {
+  width: 240px;
   height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+} 
+.card-text-entry-form {
   font-size: 1.1rem;
   line-height: 1.6;
-  text-align: left;
+  color: #ff0000;
+  text-align: center;
   padding:5px;
+}
+/* Button */
+
+/* Hover (mouse interaction) */
+.button-secondary {
+  margin-top: auto; /* Pushes the button to the bottom of the card */
+  display: block;
+  padding: 4px 5px;
+  margin-bottom: 20px;
+  width: 55%;
+  height: auto;
+  text-decoration: none;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.2rem;
+  text-align: center;
+  color: #ffffff;
+  background-color: black;
+  border-radius: 8px;
+  border: 2px solid #ffffff;
+  transition: transform 0.3s ease; /* Adds a smooth jump hover effect */
+}
+
+.button-secondary:hover {
+  transform: translateY(-5px); /* Pushes the button up when hovered */
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
 }
 
 .card-hidden {
