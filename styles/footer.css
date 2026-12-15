@@ -1,6 +1,7 @@
 /* === Compact Footer (mobile-first) === */
 .footer {
-    width: 95%;
+    margin-left: 8px;
+    width: 94%;
     padding: 8px 0;
 }
 
@@ -111,6 +112,9 @@
 
 /* --- Tablet and up: logos on one row, partners left, social right --- */
 @media screen and (min-width: 768px) {
+    .footer {
+        margin-left: 15px;
+    }
     .footer-container {
         padding: 12px 20px;
     }
@@ -147,6 +151,9 @@
 
 /* --- Desktop --- */
 @media screen and (min-width: 1200px) {
+    .footer {
+        margin-left: 30px;
+    }
     .footer-group img {
         height: 40px;
     }
