@@ -83,7 +83,6 @@ overridden by media queries. === */
 
 /* Footer Text */
 .footer-text {
-    margin-bottom: 30px;
     text-align: center;
     color: black;
     font-family: Georgia, serif;
