@@ -1,6 +1,6 @@
 /* === Compact Footer (mobile-first) === */
 .footer {
-    width: 100%;
+    width: 95%;
     padding: 8px 0;
 }
 
@@ -71,6 +71,7 @@
 
 .footer-text p {
     margin: 0;
+    color: #000;
 }
 
 .footer-text a {
