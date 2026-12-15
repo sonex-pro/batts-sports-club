@@ -10,8 +10,8 @@ overridden by media queries. === */
 }
 
 .footer-container {
-    background-color: #b2b6d0; /* footer-blue colour */
-    border: 2px solid white;
+    background-color: #ffffff; /* white */
+    border: 2px solid #000;
     max-width: 1500px;
     margin: 0 auto;
     padding: 15px 10px;
