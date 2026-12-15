@@ -1,188 +1,165 @@
-/* === Mobile-First design (code for smaller screens first) ===*/
-/* === BASE STYLES Applies to all screen by default unless
-overridden by media queries. === */
-/* Footer Styles */
+/* === Compact Footer (mobile-first) === */
 .footer {
     width: 100%;
-    background-color: #00000000;
     padding: 8px 0;
-    margin-bottom: 2px;
 }
 
 .footer-container {
-    background-color: #ffffff; /* white */
-    border: 2px solid #000;
+    box-sizing: border-box;
     max-width: 1500px;
     margin: 0 auto;
-    padding: 15px 10px;
+    padding: 10px 12px;
+    background-color: #ffffff;
+    border: 2px solid #000;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* --- Logos --- */
+.footer-logos {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 12px;
+    gap: 8px;
 }
 
-/* Main Images Section */
-.footer-main-images {
+.footer-group {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    gap: 12px;
-    width: 100%;
+    gap: 8px 12px;
 }
 
-.footer-main-images a {
+.footer-group a {
     display: block;
-    transition: transform 0.3s ease;
+    transition: transform 0.2s ease;
 }
 
-.footer-main-images a:hover {
-    transform: scale(1.05);
+.footer-group a:hover {
+    transform: scale(1.06);
 }
 
-.footer-main-images img {
-    height: 40px;
+.footer-group img {
+    display: block;
+    height: 28px;
     width: auto;
     object-fit: contain;
     border-radius: 4px;
 }
 
-/* Separation Line */
-.footer-separator {
-    width: calc(100% - 10px);
-    height: 2px;
-    background-color: #000;
-    margin: 5px 10px;
+.footer-group-social img {
+    height: 26px;
 }
 
-/* Social Media Images Section */
-.footer-social-images {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 12px;
-    width: 100%;
-}
-
-.footer-social-images a {
-    display: block;
-    transition: transform 0.3s ease;
-}
-
-.footer-social-images a:hover {
-    transform: scale(1.1);
-}
-
-.footer-social-images img {
-    height: 35px;
-    width: auto;
-    object-fit: contain;
-    border-radius: 4px;
-}
-
-/* Footer Text */
+/* --- Legal strip --- */
 .footer-text {
-    margin-bottom: 10px;
-    text-align: center;
-    color: black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2px 16px;
+    padding-top: 8px;
+    border-top: 2px solid #000;
     font-family: Georgia, serif;
-    line-height: 1.3;
+    font-size: 13px;
+    line-height: 1.4;
+    color: #000;
+    text-align: center;
 }
 
 .footer-text p {
-    font-size: 14px;
-    color: black;
+    margin: 0;
 }
 
 .footer-text a {
     color: rgb(114, 79, 147);
     text-decoration: underline;
-    transition: color 0.3s ease;
 }
 
 .footer-text a:hover {
-    color: #ddd;
+    color: #000;
 }
 
-/* === TABLET PORTRAIT (768px+) === */
-/* === screens 768px or larger ===*/
+/* Bank details: tucked away until opened */
+.footer-bank summary {
+    cursor: pointer;
+    color: rgb(114, 79, 147);
+    text-decoration: underline;
+}
+
+.footer-bank summary:hover {
+    color: #000;
+}
+
+.footer-bank[open] {
+    flex-basis: 100%;
+}
+
+.footer-bank p {
+    margin-top: 4px;
+}
+
+/* Keyboard focus */
+.footer a:focus-visible,
+.footer summary:focus-visible {
+    outline: 3px solid rgb(114, 79, 147);
+    outline-offset: 2px;
+}
+
+/* --- Tablet and up: logos on one row, partners left, social right --- */
 @media screen and (min-width: 768px) {
     .footer-container {
-        padding: 20px 15px;
-        gap: 15px;
+        padding: 12px 20px;
     }
-    
-    .footer-main-images {
-        gap: 15px;
+
+    .footer-logos {
+        flex-direction: row;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 10px 24px;
     }
-    
-    .footer-main-images img {
-        height: 50px;
+
+    .footer-group {
+        justify-content: flex-start;
+        gap: 10px 16px;
     }
-    
-    .footer-social-images {
-        gap: 15px;
+
+    .footer-group-social {
+        justify-content: flex-end;
     }
-    
-    .footer-social-images img {
+
+    .footer-group img {
+        height: 34px;
+    }
+
+    .footer-group-social img {
+        height: 32px;
+    }
+
+    .footer-text {
+        font-size: 14px;
+        justify-content: space-between;
+    }
+}
+
+/* --- Desktop --- */
+@media screen and (min-width: 1200px) {
+    .footer-group img {
         height: 40px;
     }
-    
-    .footer-separator {
-        width: calc(100% - 30px);
-        margin: 8px 15px;
-    }
-    
-    .footer-text p {
-        font-size: 15px;
+
+    .footer-group-social img {
+        height: 36px;
     }
 }
 
-/* === SMALL DESKTOP (992px+) === */
-/* === screens 992px or larger in width ===*/
-@media screen and (min-width: 1024px) {
-    .footer-container {
-        padding: 25px 20px;
-        gap: 18px;
+@media (prefers-reduced-motion: reduce) {
+    .footer-group a {
+        transition: none;
     }
-    
-    .footer-main-images {
-        gap: 25px;
-        flex-wrap: nowrap;
-    }
-    
-    .footer-main-images img {
-        height: 60px;
-    }
-    
-    .footer-social-images {
-        gap: 20px;
-        flex-wrap: nowrap;
-    }
-    
-    .footer-social-images img {
-        height: 50px;
-    }
-    
-    .footer-separator {
-        width: calc(100% - 40px);
-        margin: 10px 20px;
-    }
-    
-    .footer-text p {
-        font-size: 16px;
-    }
-}
-
-/* === LARGE DESKTOP (1200px+) === */
-/* === screens 1200px or larger in width ===*/
-@media screen and (min-width: 1200px) {
-    .footer-main-images {
-        gap: 30px;
-    }
-    
-    .footer-social-images {
-        gap: 25px;
+    .footer-group a:hover {
+        transform: none;
     }
 }
