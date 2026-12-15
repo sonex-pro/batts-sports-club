@@ -49,9 +49,9 @@ overridden by media queries. === */
 
 /* Separation Line */
 .footer-separator {
-    width: calc(100% - 20px);
+    width: calc(100% - 10px);
     height: 2px;
-    background-color: #1e3a8a;
+    background-color: #000;
     margin: 5px 10px;
 }
 
@@ -83,6 +83,7 @@ overridden by media queries. === */
 
 /* Footer Text */
 .footer-text {
+    margin-bottom: 10px;
     text-align: center;
     color: black;
     font-family: Georgia, serif;
