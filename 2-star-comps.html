@@ -1,52 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>2 Star Competitions</title>
+  <title>2 Star Competitions</title
 
-  <!-- CSS files -->
-  <link rel="stylesheet" href="styles/base.css">
-  <link rel="stylesheet" href="styles/navbar.css">
-  <link rel="stylesheet" href="styles/footer.css">
-  <link rel="stylesheet" href="styles/design-credit.css"> <!--my name and my contact email-->
-  
-  <!-- Favicon links -->
+  <!-- Favicons -->
   <link rel="apple-touch-icon" sizes="180x180" href="images/favicon-images/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-images/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-images/favicon-16x16.png">
-  <link rel="icon" href="images/favicon-images/favicon-32x32.png">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/navbar.css">
+  <link rel="stylesheet" href="styles/footer.css">
+  <link rel="stylesheet" href="styles/design-credit.css"> <!-- my name and contact email -->
+  <link rel="stylesheet" href="styles/2-star-comps.css">
 
   <!-- JavaScript files -->
   <script src="components/component-loader.js" defer></script>
   <script src="js/navbar.js" defer></script>
   <script src="js/footer-modal.js" defer></script>
   
-  <!-- Template CSS -->
-  <link rel="stylesheet" href="styles/2-star-comps.css">
+  <!-- Scroll-reveal: fades each card in the first time it enters the screen -->
+  <script src="js/scroll-reveal.js" defer></script>
 </head>
+
 <body>
   <header>
     <!-- Navbar component -->
     <div id="navbar-container" data-component="navbar"></div>
-    
-    <!-- Main heading - positioned 3px below navbar -->
-    <h1 class="page-heading">Two Star Competitions</h1>
+
+    <h1 class="page-heading">BATTS Senior 2 Star 0pen Tournament<br>Men's event and Women's event</h1>
   </header>
 
   <main>
-    <!-- Main content container - responsive wrapper -->
     <section class="section1">
-      <div class="tempory-wrapper">
-        <!-- Replace this text that is in a div class "tempory-wrapper" -->
-        <p>This Page is under construction.</p>
+      <!-- Card 1 -->
+      <div class="card card-hidden">
+        <div class="card-info-wrapper">
+          <h2>At BATTS</h2>
+          <p class="card-text-1">We regularly host Open Tournaments for juniors, approved by Table Tennis England.<br>
+            These popular events cater to players of all skill levels, from intermediate to advanced. 
+            Each tournament has an age limit and welcomes all genders.<br>
+            Every participant is guaranteed plenty of action throughout the day, with a minimum of six matches.<br>
+            Additionally, there is a £250 prize fund for each event. Entry forms can be found below.</p>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="card card-hidden">
+        <div class="card-info-wrapper">
+         <h2>Key Information</h2>
+         <p class="card-text-1">Please read the entry form carefully before submitting it. 
+           Entries are confirmed only upon payment of the fee.<br>
+           We cannot reserve places without payment.
+           If we need to cancel or postpone any tournament, your entry fee will be fully refunded.<br>
+           Upon submitting your entry, you will immediately receive the tournament details via email. 
+           Please retain this email for future reference. All applications will be acknowledged.</p>
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="card card-hidden">
+        <div class="card-info-wrapper">
+         <h2>Contact</h2>
+         <p class="card-text-2">If you do not receive a response from the organiser within 48 hours, 
+           or have any questions regarding our junior tournaments, 
+           please contact Graham Frankel: 
+           <a href="mailto:grahamf49@gmail.com">grahamf49@gmail.com</a> 
+           or by phone on <a href="tel:07771506950">0777 150 6950</a>.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section2">
+          <!-- Card 4 ENTRY FORM 1-->
+      <div class="card card-hidden">
+        <div class="entry-form-wrapper">
+          <h2>Sunday 13th September 2026</h2>
+          <p class="card-text-entry-form">BATTS Under 13<br>* Two Star *<br>Tournament<br>09:30 - 16:30</p>
+          <a class="button-secondary">Closed</a>
+        </div>
+      </div>
+      <!-- Card 5 ENTRY FORM 2-->
+      <div class="card card-hidden">
+        <div class="entry-form-wrapper">
+          <h2>Tuesday 29th December 2026</h2>
+          <p class="card-text-entry-form">BATTS Under 15<br>* Two Star *<br>Tournament<br>09:30 - 16:30</p>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSfLtyQ8KmXnC7cb8xUWxVCoFYseqal10VIP5PFNXPM4eoOorA/viewform" class="button-secondary">Entry Form</a>
+        </div>
       </div>
     </section>
   </main>
-  
+
   <footer>
     <!-- Footer component -->
     <div id="footer-container" data-component="footer"></div>
   </footer>
+  
 </body>
 </html>
