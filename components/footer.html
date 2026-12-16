@@ -48,12 +48,28 @@
         <div class="footer-text">
             <p>&copy; 2026 Batts Table Tennis Club. All rights reserved.</p>
             <a href="privacy-policy.html">Privacy Policy</a>
-            <details class="footer-bank">
-                <summary>Bank details</summary>
-                <p>Batts Table Tennis<br>Account: 23166968<br>Sort code: 77-13-10</p>
-            </details>
+            <button type="button" class="footer-bank-btn" data-bank-open aria-haspopup="dialog">Bank details</button>
             <p>Web design email: carl.johnson.batts@gmail.com</p>
         </div>
 
     </div>
+
+    <!-- Bank details modal (opened by the "Bank details" button; handled by footer-modal.js) -->
+    <dialog id="bank-dialog" class="footer-modal" aria-labelledby="bank-title">
+        <button type="button" class="footer-modal-close" data-modal-close aria-label="Close">&times;</button>
+        <h2 id="bank-title">Bank details</h2>
+        <p class="footer-modal-name">Batts Table Tennis Club and Sports Centre</p>
+        <dl class="footer-modal-list">
+            <div class="footer-modal-row">
+                <dt>Account number</dt>
+                <dd>23166968</dd>
+                <button type="button" class="footer-modal-copy" data-copy="23166968">Copy</button>
+            </div>
+            <div class="footer-modal-row">
+                <dt>Sort code</dt>
+                <dd>77-13-10</dd>
+                <button type="button" class="footer-modal-copy" data-copy="77-13-10">Copy</button>
+            </div>
+        </dl>
+    </dialog>
 </div>

@@ -84,28 +84,114 @@
     color: #000;
 }
 
-/* Bank details: tucked away until opened */
-.footer-bank summary {
-    cursor: pointer;
+/* Bank details button (looks like the other footer links) */
+.footer-bank-btn {
+    padding: 0;
+    background: none;
+    border: none;
+    font: inherit;
     color: rgb(114, 79, 147);
     text-decoration: underline;
+    cursor: pointer;
 }
 
-.footer-bank summary:hover {
+.footer-bank-btn:hover {
     color: #000;
 }
 
-.footer-bank[open] {
-    flex-basis: 100%;
+/* Bank details modal (native <dialog>) */
+.footer-modal {
+    box-sizing: border-box;
+    width: min(92vw, 360px);
+    padding: 20px;
+    background: #fff;
+    color: #000;
+    border: 2px solid #000;
+    border-radius: 8px;
+    font-family: Georgia, serif;
+    text-align: left;
 }
 
-.footer-bank p {
-    margin-top: 4px;
+.footer-modal::backdrop {
+    background: rgba(0, 0, 0, 0.65);
+}
+
+body:has(.footer-modal[open]) {
+    overflow: hidden;
+}
+
+/* Explicit colours: the site sets h2 and p to white globally */
+.footer-modal h2 {
+    margin: 0 0 4px;
+    font-size: 1.25rem;
+    color: #000;
+}
+
+.footer-modal-name {
+    margin: 0 0 14px;
+    color: #000;
+}
+
+.footer-modal-list {
+    margin: 0;
+}
+
+.footer-modal-row {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    column-gap: 12px;
+    padding: 10px 0;
+    border-top: 1px solid #000;
+}
+
+.footer-modal-row dt {
+    grid-column: 1;
+    font-size: 0.8rem;
+    color: #444;
+}
+
+.footer-modal-row dd {
+    grid-column: 1;
+    margin: 0;
+    font-size: 1.2rem;
+    letter-spacing: 0.04em;
+    color: #000;
+}
+
+.footer-modal-copy {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    padding: 6px 12px;
+    background: rgb(114, 79, 147);
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.footer-modal-copy:hover {
+    background: #000;
+}
+
+.footer-modal-close {
+    position: absolute;
+    top: 6px;
+    right: 8px;
+    padding: 0 6px;
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    line-height: 1;
+    color: #000;
+    cursor: pointer;
 }
 
 /* Keyboard focus */
 .footer a:focus-visible,
-.footer summary:focus-visible {
+.footer button:focus-visible {
     outline: 3px solid rgb(114, 79, 147);
     outline-offset: 2px;
 }
@@ -114,6 +200,7 @@
 @media screen and (min-width: 768px) {
     .footer {
         margin-left: 15px;
+
     }
     .footer-container {
         padding: 12px 20px;
