@@ -33,7 +33,7 @@ main {
 .page-heading {
   margin: 10px 0;
   text-align: center;
-  color: #000000;
+  color: #ffffff;
   font-weight: bold;
 }
 
@@ -172,7 +172,6 @@ main {
   }
 
   .entry-form-wrapper {
-  padding: 8px;
   width: 385px; /* width of the entry form card */
   height: auto;
   }
