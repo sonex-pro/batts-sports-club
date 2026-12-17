@@ -27,7 +27,7 @@ main {
 
 /* === PAGE HEADING (H1) === */
 .page-heading {
-  margin: 20px 0 20px 0;  /*top, right, bottom, left*/
+  margin: 20px 0 10px 0;  /*top, right, bottom, left*/
   text-align: center;
   color: #d30606; /* Harlow Red */
   font-weight: bold;
@@ -53,7 +53,7 @@ main {
    .card-hidden = ONLY the "not shown yet" state (JS removes it on scroll) */
 
 .card-heading {
-  padding-top: 30px;
+  padding-top: 20px;
   color: #ffffff;
   font-weight: bold;
   text-align: center;
@@ -86,7 +86,7 @@ main {
   font-size: 1.1rem;
   line-height: 1.6;
   color: #ffffff;
-  text-align: center;
+  text-align: left;
   padding: 30px 0 30px 0;
 }
 /* Button */
@@ -138,11 +138,11 @@ main {
 @media (min-width: 950px) {
 
   .entry-form-wrapper {
-  width: 80%; /* width of the harlow league card */
+  width: 90%; /* width of the harlow league card */
   height: auto;
   }
   .harlow-league-logo {
-  width: 80%; /*image width*/
+  width: 30%; /*image width*/
 }
 }
 
@@ -150,7 +150,7 @@ main {
 @media (min-width: 1200px) {
 
   .entry-form-wrapper {
-  width: 900px; /* width of the harlow league card */
+  width: 1100px; /* width of the harlow league card */
   height: auto;
   }
   .harlow-league-logo {

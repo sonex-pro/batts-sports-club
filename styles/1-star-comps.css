@@ -34,6 +34,16 @@ main {
 }
 
 /* === PAGE SECTION 1, IS ALSO THE CARD FLEX WRAPPER === */
+.section1-heading {
+  width: 80%;
+  text-align: left;
+  margin-bottom: 1rem;
+  border:2px solid #000000;
+  padding:6px;
+  background-color: #d0e5ee;
+  border-radius: 5px;
+  box-shadow:10px 10px 5px 0px;
+}
 .section1 {
   display: flex;
   flex-wrap: wrap;
