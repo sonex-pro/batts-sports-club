@@ -5,3 +5,4 @@ off Blue #d0e5ee
 Entry Form Button text red #ff0000
 Teal #00808c
 purple #5a1c94
+Harlow Red #d30606

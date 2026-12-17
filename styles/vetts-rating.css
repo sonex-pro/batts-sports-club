@@ -75,24 +75,24 @@ main {
   box-shadow:10px 10px 5px 0px;
 }
 .card-text-1 {
-  width: 315px;
-  height: 453px;
-  font-size: 1.1rem;
-  line-height: 1.6;
-  text-align: left;
-  padding:5px;
-}
-.card-text-2 {
-  width: 315px;
+  width: 315px; /* width of the info card */
   height: auto;
   font-size: 1.1rem;
   line-height: 1.6;
   text-align: left;
-  padding:5px;
+  padding:6px;
+}
+.card-text-2 {
+  width: 315px; /* width of the info card */
+  height: auto;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  text-align: left;
+  padding:6px;
 }
 .entry-form-wrapper {
   padding: 8px;
-  width: 315px;
+  width: 315px; /* width of the entry form card */
   height: auto;
   display: flex;
   flex-direction: column;
@@ -156,14 +156,25 @@ main {
 
 /* === TABLET: screens 950px or wider === */
 @media (min-width: 950px) {
-  .card {
+
+    .card-text-1 {
+  width: 550px; /* width of the info card */
+  height: auto;
+  }
+
+  .card-text-2 {
+  width: 550px; /* width of the info card */
+  height: auto;
+  }
+
+  .entry-form-wrapper {
+  width: 385px; /* width of the entry form card */
+  height: auto;
   }
 }
 
 /* === LAPTOP: screens 1200px or wider === */
 @media (min-width: 1200px) {
-  .card {
-  }
 }
 
 /* === LARGE DESKTOP: screens 1750px or wider === */
