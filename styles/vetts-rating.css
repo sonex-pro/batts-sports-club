@@ -52,6 +52,11 @@ main {
   text-align: center;
   margin-bottom: 1rem;
 }
+.vetts-rating-image { /*image width*/  
+  width: 96%;
+  height: auto;
+}
+
 .section2 {
   display: flex;
   flex-wrap: wrap;
@@ -166,6 +171,10 @@ main {
   width: 550px; /* width of the info card */
   height: auto;
   }
+  .vetts-rating-image { /*image width*/  
+   width: 900px;
+   height: auto;
+  }
 
   .card-text-2 {
   width: 550px; /* width of the info card */
@@ -180,6 +189,10 @@ main {
 
 /* === LAPTOP: screens 1200px or wider === */
 @media (min-width: 1200px) {
+  .vetts-rating-image { /*image width*/  
+   width: 1200px;
+   height: auto;
+  }
 }
 
 /* === LARGE DESKTOP: screens 1750px or wider === */
