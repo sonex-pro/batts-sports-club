@@ -1,0 +1,121 @@
+/* === Mobile-First design (code for smaller screens first) === */
+/* === TEMPLATE CSS - Common styles for all pages based on template.html === */
+
+/* h1, h2 and p colours are set here and not in base.css */
+/* h1, h2 and p sizes are set in base.css */
+h1, h2, p {
+  color: #ffffff; /* default colour if none is set elsewhere */
+}
+
+html, body {
+  min-height: 100%;
+  margin: 0;
+}
+
+/* Full background image. Flexbox on body controls the page layout. */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color:#a0aebc;/* Blue Grey */
+}
+
+/* Main takes all the spare vertical space */
+main {
+  flex: 1;
+}
+
+/* === PAGE HEADING (H1) === */
+.page-heading {
+  margin: 20px 0 10px 0;  /*top, right, bottom, left*/
+  text-align: center;
+  color: #d30606; /* Harlow Red */
+  font-weight: bold;
+}
+
+/* === PAGE SECTION 1, IS ALSO THE CARD FLEX WRAPPER === */
+.section1 {
+  display:flex;
+  flex-direction: row;
+  justify-content: center;
+  margin-top: 0.4rem;
+  margin-bottom: 1.5rem;
+  padding: 6px;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  align-items: center;
+}
+
+.badminton-image {
+  width: 96%; /*image width*/
+  height: auto;
+  margin: 0 auto;
+  border: 2px solid red;
+  border-radius: 5px;
+  box-shadow:10px 10px 5px 0px;
+}
+
+/* === CARD === */
+
+.card-heading {
+  padding-top: 20px;
+  color: red;
+  font-weight: bold;
+  text-align: center;
+}
+.card {
+  padding: 0.5rem;
+}
+
+.entry-form-wrapper {
+  padding: 8px;
+  width: 96%; /* width of the badminton card on mobile */
+  height: auto;
+  background-color: #a0aebc; /* Blue Grey */
+  border: 2px solid red;
+  border-radius: 5px;
+  box-shadow:10px 10px 5px 0px;
+} 
+.card-text-entry-form {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #000000;
+  text-align: left;
+  padding: 10px 5px 20px 5px;
+}
+
+/* === RESPONSIVE BREAKPOINTS === */
+
+/* === TABLET: screens 950px or wider === */
+@media (min-width: 950px) {
+
+  .entry-form-wrapper {
+   width: 500px; /* width of the badminton card on tablet, % did not work*/
+   height: auto;
+  }
+   .badminton-image {
+    width: 435px; /*image width*/
+    height: auto;
+  }
+}
+
+/* === LAPTOP: screens 1200px or wider === */
+@media (min-width: 1200px) {
+
+  .entry-form-wrapper {
+   width: 500px; /* width of the badminton card */
+   height: auto;
+  }
+  .badminton-image {
+   width: 435px; /*image width*/
+   height: auto;
+  }
+}
+
+/* === LARGE DESKTOP: screens 1750px or wider === */
+@media (min-width: 1750px) {
+}
