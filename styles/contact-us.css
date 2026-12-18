@@ -1,0 +1,146 @@
+/* === Mobile-First design (code for smaller screens first) ===*/
+/* === BASE STYLES Applies to all screen by default unless
+overridden by media queries. === */
+/* === TEMPLATE CSS - Common styles for all pages based on template.html === */
+
+/* h1 h2 and p colours are set here and not in base.css */
+/* h1 h2 and p sizes are set in base.css */
+h1, h2, p {
+  color: #000000;/* if no colours are set in the file this will be the default colour */
+}
+/* This is where the background colour is overridden from base.css */
+body {
+  background-color: #ffffff;/* white for template change for a new colour*/
+}
+
+/* === PAGE HEADING H1 STYLES === */
+.page-heading {
+  margin-top: 4px;
+  text-align: center;
+  color: #000000;/* text colour for h1 heading */
+  font-weight: bold;
+}
+
+/* === PAGE SECTION 1 STYLES === */
+.section1 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 0.8rem;
+  width: 100%;
+  margin-top: 0.4rem;
+  margin-bottom: 1rem;
+  padding: 6px;
+  box-sizing: border-box;
+}
+
+/* === CONTENT WRAPPER STYLES === */
+.contact-wrapper {
+  max-width: 1200px;  /* Limit max width for better readability */
+  margin: 0 auto;     /* Center the content */
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+}
+
+/* === THREE BLOCKS CONTAINER === */
+/* Mobile: stacked in a column */
+.contact-blocks {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* === CONTACT CARDS === */
+.contact-card {
+  flex: 1;
+  box-sizing: border-box;
+  background-color: #f4f9fc;
+  border: 1px solid #b7d4e3;
+  border-radius: 10px;
+  padding: 0.8rem 1rem;
+  text-align: center;
+}
+.contact-card h2 {
+  margin-top: 0;
+}
+.contact-card p {
+  margin: 0.4rem 0;
+}
+.contact-name {
+  font-weight: bold;
+}
+
+/* === LINKS === */
+.contact-card a {
+  color: #0b4f8a;
+  font-weight: bold;
+  text-decoration: underline;
+  overflow-wrap: anywhere; /* stops long emails overflowing on small screens */
+}
+.contact-card a:hover,
+.contact-card a:focus {
+  color: #062f54;
+}
+
+/* === COACH TABLE === */
+.table-scroll {
+  overflow-x: auto; /* table scrolls inside its card, never the whole page */
+}
+.contact-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+.contact-table th,
+.contact-table td {
+  padding: 0.6rem 0.5rem;
+  border-bottom: 1px solid #b7d4e3;
+  vertical-align: top;
+  color: #000000;
+}
+.contact-table th {
+  background-color: #dcecf5;
+}
+.contact-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* === RESPONSIVE BREAKPOINTS === */
+
+/* === TABLET / LAPTOP 950px+ (MY HONOR TABLET IS 1143PX WIDE) === */
+/* Blocks go side by side as a flex row */
+@media (min-width: 950px) {
+  .contact-wrapper {
+    width: 96%;
+    max-width: 1600px;
+  }
+  .contact-blocks {
+    flex-direction: row;
+    align-items: stretch;
+    gap: 1rem;
+  }
+  .contact-card {
+    min-width: 0; /* lets blocks shrink instead of overflowing */
+  }
+  /* table tennis block is wider as it has the most content */
+  .contact-card:nth-child(2) {
+    flex: 1.4;
+  }
+}
+
+/* === LAPTOP 1200px+ (MACBOOK) === */
+@media (min-width: 1200px) {
+  .contact-wrapper {
+    width: 94%;
+  }
+}
+
+/* === LARGE DESKTOP 1750px+ === */
+@media (min-width: 1750px) {
+  .contact-wrapper {
+    width: 90%;
+  }
+}
