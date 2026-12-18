@@ -46,6 +46,12 @@ main {
   padding: 6px;
   box-sizing: border-box;
 }
+.section1-text {
+  color: #ffffff;
+  width: 100%;
+  text-align: center;
+  margin-bottom: 1rem;
+}
 .section2 {
   display: flex;
   flex-wrap: wrap;
@@ -87,7 +93,7 @@ main {
   height: auto;
   font-size: 1.1rem;
   line-height: 1.6;
-  text-align: left;
+  text-align: center;
   padding:6px;
 }
 .entry-form-wrapper {
@@ -156,7 +162,6 @@ main {
 
 /* === TABLET: screens 950px or wider === */
 @media (min-width: 950px) {
-
     .card-text-1 {
   width: 550px; /* width of the info card */
   height: auto;
