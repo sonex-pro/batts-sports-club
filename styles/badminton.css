@@ -46,6 +46,7 @@ main {
 .wrapper {
   display: flex;
   flex-direction: row;
+  flex-wrap: wrap;
   gap: 20px;
   align-items: center;
 }
@@ -66,9 +67,6 @@ main {
   color: red;
   font-weight: bold;
   text-align: center;
-}
-.card {
-  padding: 0.5rem;
 }
 
 .entry-form-wrapper {
@@ -94,11 +92,11 @@ main {
 @media (min-width: 950px) {
 
   .entry-form-wrapper {
-   width: 500px; /* width of the badminton card on tablet, % did not work*/
+   width: 480px; /* width of the badminton card on tablet, % did not work*/
    height: auto;
   }
    .badminton-image {
-    width: 435px; /*image width*/
+    width: 415px; /*image width*/
     height: auto;
   }
 }
