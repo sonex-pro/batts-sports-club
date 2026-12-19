@@ -70,9 +70,10 @@ main {
 }
 
 .entry-form-wrapper {
-  padding: 8px;
+  margin: 0 auto;
   width: 96%; /* width of the badminton card on mobile */
   height: auto;
+  padding: 8px;
   background-color: #a0aebc; /* Blue Grey */
   border: 2px solid red;
   border-radius: 5px;
@@ -106,11 +107,11 @@ main {
 
   .entry-form-wrapper {
    width: 500px; /* width of the badminton card */
-   height: auto;
+   height: 400px;
   }
   .badminton-image {
-   width: 435px; /*image width*/
-   height: auto;
+   width: auto; /*image width*/
+   height: 400px;
   }
 }
 
