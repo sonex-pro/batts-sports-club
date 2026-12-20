@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Club Practice</title>
+
+  <!-- Favicons -->
+  <link rel="apple-touch-icon" sizes="180x180" href="images/favicon-images/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-images/favicon-16x16.png">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/navbar.css">
+  <link rel="stylesheet" href="styles/footer.css">
+  <link rel="stylesheet" href="styles/design-credit.css"> <!-- my name and contact email -->
+  <link rel="stylesheet" href="styles/club-practice.css">
+
+  <!-- JavaScript files -->
+  <script src="components/component-loader.js" defer></script>
+  <script src="js/navbar.js" defer></script>
+  <script src="js/footer-modal.js" defer></script>
+  
+  <!-- Scroll-reveal: fades each card in the first time it enters the screen -->
+  <script src="js/scroll-reveal.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <!-- Navbar component -->
+    <div id="navbar-container" data-component="navbar"></div>
+
+    <h1 class="page-heading">Club Practice Sessions</h1>
+  </header>
+
+  <main>
+    <section class="section1">
+      <!-- club practice image 1-->
+      <div class="card card-hidden">
+          <img class="player-image" src="images/club-practice.avif" alt="club image">
+      </div>
+      <!-- club practice image 2-->
+      <div class="card card-hidden">
+          <img class="player-image" src="images/club-practice-2.avif" alt="club image 2">
+      </div>
+    </section>
+    <section class="section2">
+      <!-- Card 1 -->
+      <div class="card card-hidden">
+        <div class="card-info-wrapper">
+          <p class="card-text-1">Batts table tennis club offers a vibrant and inclusive environment.<br>
+            Practice is available for all ages and skill levels.<br>
+            Whether you're a seasoned player or just starting out, our sessions provide the perfect opportunity for you to enjoy the sport.<br>
+            A great time to improve your game and connect with fellow enthusiasts.</p>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="card card-hidden">
+        <div class="card-info-wrapper">
+         <p class="card-text-1">With a range of sessions available throughout the week.<br>
+          See our <a href="calendar.html">Batts Calendar</a> for more details.<br>
+          Including afternoon and evening options, there's something for everyone at Batts.<br>
+          Open Monday, Wednesday and Friday evenings.<br>
+          Tuesday and Thursday lunch times</p>
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="card card-hidden">
+        <div class="card-info-wrapper">
+         <p class="card-text-2">Club practice is free for members, visitors fees apply.</p>
+         <a href="membership.html" class="button-secondary">Membership Fees</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <!-- Footer component -->
+    <div id="footer-container" data-component="footer"></div>
+  </footer>
+  
+</body>
+</html>
