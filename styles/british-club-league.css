@@ -163,13 +163,18 @@ main {
   }
 
   .player-image {
-  width: 385px; /* width of the entry form card */
+  width: 395px; /* width of the entry form card */
   height: auto;
   }
 }
 
 /* === LAPTOP: screens 1200px or wider === */
 @media (min-width: 1200px) {
+
+  .player-image {
+  width: 480px; /* width of image */
+  height: auto;
+  }
 }
 
 /* === LARGE DESKTOP: screens 1750px or wider === */
