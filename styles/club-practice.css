@@ -22,7 +22,7 @@ body {
 
 /* Main takes all the spare vertical space */
 main {
-  flex: 1;
+  flex: 1; /* takes all the spare vertical space */
 }
 
 /* === PAGE HEADING (H1) === */
