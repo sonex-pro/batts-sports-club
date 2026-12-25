@@ -1,52 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Party Booking</title>
+  <title>Batts Party Booking</title>
 
-  <!-- CSS files -->
-  <link rel="stylesheet" href="styles/base.css">
-  <link rel="stylesheet" href="styles/navbar.css">
-  <link rel="stylesheet" href="styles/footer.css">
-  <link rel="stylesheet" href="styles/design-credit.css"> <!--my name and my contact email-->
-  
-  <!-- Favicon links -->
+  <!-- Favicons -->
   <link rel="apple-touch-icon" sizes="180x180" href="images/favicon-images/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-images/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-images/favicon-16x16.png">
-  <link rel="icon" href="images/favicon-images/favicon-32x32.png">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/navbar.css">
+  <link rel="stylesheet" href="styles/footer.css">
+  <link rel="stylesheet" href="styles/design-credit.css"> <!-- my name and contact email -->
+  <link rel="stylesheet" href="styles/party-booking.css">
 
   <!-- JavaScript files -->
   <script src="components/component-loader.js" defer></script>
   <script src="js/navbar.js" defer></script>
   <script src="js/footer-modal.js" defer></script>
   
-  <!-- Template CSS -->
-  <link rel="stylesheet" href="styles/party-booking.css">
+  <!-- Scroll-reveal: fades each card in the first time it enters the screen -->
+  <script src="js/scroll-reveal.js" defer></script>
 </head>
+
 <body>
   <header>
     <!-- Navbar component -->
     <div id="navbar-container" data-component="navbar"></div>
-    
-    <!-- Main heading - positioned 3px below navbar -->
-    <h1 class="page-heading">Party Booking</h1>
+
+    <h1 class="page-heading">Batts Party Booking</h1>
   </header>
 
   <main>
-    <!-- Main content container - responsive wrapper -->
     <section class="section1">
-      <div class="tempory-wrapper">
-        <!-- Replace this text that is in a div class "tempory-wrapper" -->
-        <p>This Page is under construction.</p>
+      <!-- Card 1 -->
+      <div class="card card-hidden">
+        <div class="card-info-wrapper">
+          <p class="card-text-1">At Cooke & Deaton Table Tennis coaching.<br>
+            We pride ourselves in providing a range of Top Quality Coaches, many with International experience.<br>
+            Our Coaching Team are keen to help & Inspire you as well as share their experiences in order to help you achieve your goals.<br>
+            We also endeavour to make the process exciting and enjoyable!</p>
+              <img class="party-image" src="images/party-images/party-1.avif" alt="Party Image 1">
+        </div>
       </div>
+      <!-- Card 2 -->
+      <div class="card card-hidden">
+        <div class="card-info-wrapper">
+         <p class="card-text-1">If you love table tennis as much as we do then you're in the right place.<br>
+          Whether you're a beginner just picking up a bat for the first time,<br>
+          or a league player who wants to play to your full potential, or whether you're returning to the game after a time away,<br>
+          we'd love to help.</p>
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="card card-hidden">
+        <div class="card-info-wrapper">
+         <p class="card-text-1">If you love table tennis as much as we do then you're in the right place.<br>
+          Whether you're a beginner just picking up a bat for the first time,<br>
+          or a league player who wants to play to your full potential, or whether you're returning to the game after a time away,<br>
+          we'd love to help.</p>
+        </div>
+      </div>
+      <!-- Card 4 -->
+      <div class="card card-hidden">
+        <div class="card-info-wrapper">
+         <p class="card-text-1">If you love table tennis as much as we do then you're in the right place.<br>
+          Whether you're a beginner just picking up a bat for the first time,<br>
+          or a league player who wants to play to your full potential, or whether you're returning to the game after a time away,<br>
+          we'd love to help.</p>
+        </div>
+      </div>
+
     </section>
   </main>
-  
+
   <footer>
     <!-- Footer component -->
     <div id="footer-container" data-component="footer"></div>
   </footer>
+  
 </body>
 </html>

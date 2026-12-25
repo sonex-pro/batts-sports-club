@@ -17,7 +17,7 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background-color: #a0aebc;/* blue/grey */
+  background-color: #f1f1f1;/* off white */
 }
 
 /* Main takes all the spare vertical space */
@@ -69,7 +69,7 @@ main {
   align-items: center;
   padding:8px;
   border-radius: 5px;
-  box-shadow:0 4px 12px #b8f3c7;
+  box-shadow:0 4px 12px #000000;
 }
 .card-text-1 {
   width: 315px; /* width of the info card */
@@ -95,7 +95,7 @@ main {
   flex-direction: column;
   align-items: center;
   border-radius: 5px;
-  box-shadow:0 4px 12px #b8f3c7;
+  box-shadow:0 4px 12px #000000;
 } 
 .card-text-entry-form {
   font-size: 1.1rem;

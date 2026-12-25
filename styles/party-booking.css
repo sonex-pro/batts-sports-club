@@ -1,87 +1,197 @@
-/* === Mobile-First design (code for smaller screens first) ===*/
-/* === BASE STYLES Applies to all screen by default unless
-overridden by media queries. === */
+/* === Mobile-First design (code for smaller screens first) === */
 /* === TEMPLATE CSS - Common styles for all pages based on template.html === */
 
-/* h1 h2 and p colours are set here and not in base.css */
-/* h1 h2 and p sizes are set in base.css */
+/* h1, h2 and p colours are set here and not in base.css */
+/* h1, h2 and p sizes are set in base.css */
 h1, h2, p {
-  color: #000000;/* if no colours are set in the file this will be the default colour */
+  color: #000000; /* default colour if none is set elsewhere */
 }
-/* This is where the background colour is overridden from base.css */
-/*-----*/
-/* Delete this below to use base.css background colour #cce5f0;/* Off-blue*/
+
+html, body {
+  min-height: 100%;
+  margin: 0;
+}
+
+/* Full background image. Flexbox on body controls the page layout. */
 body {
-    background-color: #ffffff;/* white for template change for a new colour*/
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #00a5e3;/* mid blue */
 }
-/*-----*/
-/* === ***** YOUR HONOR MOBILE STYLES FIRST ***** === */
 
- /* === PAGE HEADING H1 STYLES === */
+/* Main takes all the spare vertical space */
+main {
+  flex: 1; /* takes all the spare vertical space */
+}
 
+/* === PAGE HEADING (H1) === */
 .page-heading {
-  margin-top: 4px;
+  margin: 10px 0;
   text-align: center;
-  color: #000000;/* text colour for h1 heading */
   font-weight: bold;
 }
 
-/* === PAGE SECTION 1 STYLES === */
-/* Main section styles with 3px spacing below navbar */
-.section1  {
+/* === PAGE SECTION 1, IS ALSO THE CARD FLEX WRAPPER === */
+.section1 {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   align-items: flex-start;
-  gap: 0.8rem;
+  gap: 1rem;
+  width: 100%;
+  margin-top: 0.4rem;
+  margin-bottom: 1.5rem;
+  padding: 6px;
+  box-sizing: border-box;
+}
+.section2 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1rem;
   width: 100%;
   margin-top: 0.4rem;
   margin-bottom: 1rem;
   padding: 6px;
+  box-sizing: border-box;
 }
 
-/* === CONTENT WRAPPER STYLES === */
-.tempory-wrapper {
-  max-width: 1200px;  /* Limit max width for better readability */
-  margin: 0 auto; /* Center the content */
+/* === CARDS ===
+   .card       = the permanent look (stays after the card is revealed)
+   .card-hidden = ONLY the "not shown yet" state (JS removes it on scroll) */
+.card {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   justify-content: center;
-  align-items: flex-start;
-  gap: 0.8rem;
-  width: 100%;
+  background-image: url('../images/party-images/party-background.avif');
+  background-size: cover;
+  background-position: center;
+  border: 1px solid #000000;
+  border-radius: 25px;
+  padding: 0.5rem;
+  transition: opacity 0.6s ease, transform 0.6s ease;
 }
-.tempory-wrapper p {
+.card-info-wrapper { /* card outer border */
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding:8px;
+  border-radius: 20px;
+}
+.card-text-1 {
+  width: 300px;
+  height: 200px;
+  background-color: #c792c7; /* pink light */
+  font-size: 1.1rem;
+  line-height: 1.6;
+  text-align: left;
+  padding:6px;
+  border-radius: 20px;
+}
+
+.party-image {
+  width: 300px;
+  height: 200px;
+  padding: 8px;
+  width: 315px; /* width of camp image */
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 20px;
+} 
+.card-text-entry-form {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: red;
   text-align: center;
+  padding:5px;
+}
+/* Button */
+
+/* Hover (mouse interaction) */
+.button-secondary {
+  margin-top: auto; /* Pushes the button to the bottom of the card */
+  display: block;
+  padding: 4px 5px;
+  margin-bottom: 20px;
+  width: 55%;
+  height: auto;
+  text-decoration: none;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.2rem;
+  text-align: center;
+  color: #ffffff;
+  background-color: black;
+  border-radius: 8px;
+  border: 2px solid #ffffff;
+  transition: transform 0.3s ease; /* Adds a smooth jump hover effect */
+}
+
+.button-secondary:hover {
+  transform: translateY(-5px); /* Pushes the button up when hovered */
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card-hidden {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+/* Respect people who turn animations off in their device settings */
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+  .card-hidden {
+    transform: none;
+  }
 }
 
 /* === RESPONSIVE BREAKPOINTS === */
 
- /* === TABLET 950px+ (MY HONOR TABLET IS 1143PX WIDE === */
- /* === SCREENS 950px OR LARGER IN WIDTH ===*/
+/* === TABLET: screens 950px or wider === */
 @media (min-width: 950px) {
 
-.tempory-wrapper {
-  width: 70%;
-}
+  .card {
+    width: 800px;
+    height: 380px;
+  }
+
+  .card-text-1 {
+  width: 550px; /* width of the info card */
+  height: auto;
+  }
+
+  .card-text-2 {
+  width: 550px; /* width of the info card */
+  height: auto;
+  }
+
+  .party-image {
+  width: 420px; /* width of image */
+  height: auto;
+  }
 }
 
- /* === LAPTOP 1200px+) === */
- /* === SCREENS 1200px OR LARGER IN WIDTH ===*/
+/* === LAPTOP: screens 1200px or wider === */
 @media (min-width: 1200px) {
-
-.tempory-wrapper {
-  width: 65%;
+  .card {
+  width: 1200px;
+  height: 400px;
+  }
+  .party-image {
+  width: 480px; /* width of image */
+  height: auto;
+  }
 }
-}
 
-/* === LARGE DESKTOP HERE (1750px+) === */
-/* === screens 1750px or larger in width ===*/
+/* === LARGE DESKTOP: screens 1750px or wider === */
 @media (min-width: 1750px) {
 
-.tempory-wrapper {
-  width: 60%;
 }
-
-}
-
