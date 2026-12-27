@@ -1,84 +1,163 @@
-/* === Mobile-First design (code for smaller screens first) ===*/
-/* === BASE STYLES Applies to all screen by default unless
-overridden by media queries. === */
+/* === Mobile-First design (code for smaller screens first) === */
 /* === TEMPLATE CSS - Common styles for all pages based on template.html === */
 
-/* h1 h2 and p colours are set here and not in base.css */
-/* h1 h2 and p sizes are set in base.css */
-h1, h2, p {
-  color: #000000;/* if no colours are set in the file this will be the default colour */
+/* === This file has had a lot of checks by Claude, December 2026 === */
+
+/* h1, h2 and p colours are set here and not in base.css */
+/* h1, h2 and p sizes are set in base.css */
+h1, h2 {
+  color: red; /* default colour if none is set elsewhere */
 }
-/* override base.css background color */
+
+html, body {
+  min-height: 100vh;
+  margin: 0; /* removes the browsers default outer white border */
+}
+
+/* Full background colour */
 body {
-    background-color: #a0aebc;/* blue grey */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #d0e5ee;/* off blue */
 }
-/* === ***** YOUR HONOR MOBILE STYLES FIRST ***** === */
 
- /* === PAGE HEADING H1 STYLES === */
+/* Main takes all the spare vertical space */
+main {
+  flex: 1; /* takes all the spare vertical space */
+}
 
+/* === PAGE HEADING (H1) === */
 .page-heading {
-  margin-top: 4px;
+  margin: 10px 0;
   text-align: center;
-  color: #000000;/* text colour for h1 heading */
   font-weight: bold;
 }
 
-/* === PAGE SECTION 1 STYLES === */
-/* Main section styles with 3px spacing below navbar */
-.section1  {
+/* === PAGE SECTION 1, IS ALSO THE CARD FLEX WRAPPER === */
+.section1 {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: flex-start;
-  gap: 0.8rem;
-  width: 100%;
-  margin-top: 0.4rem;
-  margin-bottom: 1rem;
-  padding: 6px;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  width: 98%;
+  margin: 20px auto; /* center the section */
 }
 
-/* === CONTENT WRAPPER STYLES === */
-.tempory-wrapper {
-  max-width: 1200px;  /* Limit max width for better readability */
-  margin: 0 auto; /* Center the content */
+/* === CARDS ===
+   .card       = the permanent look (stays after the card is revealed)
+   .card-hidden = ONLY the "not shown yet" state (JS removes it on scroll) */
+.card {
   display: flex;
+  flex-direction: row;
   flex-wrap: wrap;
-  justify-content: center;
-  align-items: flex-start;
-  gap: 0.8rem;
-  width: 100%;
+  align-items: center;
+  transition: opacity 0.6s ease, transform 0.6s ease;
 }
-.tempory-wrapper p {
-  text-align: center;
+.card-info-wrapper { /* card outer border */
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding:15px;
+}
+
+.text-wrapper {
+  display: flex;
+  width: 315px; /* width of text in card */
+  width: min(315px, 82vw); /*Small phones: the fixed 315px widths can overflow narrow screens.*/
+  box-sizing: border-box;
+  height: auto;
+  flex-direction: column;
+  justify-content: center;
+  align-items: left;
+  box-shadow:10px 10px 5px 0px;
+
+}
+
+.card-text-1 {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-weight: bold;
+  text-align: left;
+  padding: 6px;
+}
+.text-1-red {
+  padding-left: 6px;
+}
+
+.membership-image {
+  width: 315px; /* width of image same as text in card */
+  width: min(315px, 82vw); /*Small phones: the fixed 315px widths can overflow narrow screens.*/
+  box-sizing: border-box;
+  height: auto;
+  padding: 8px;
+} 
+
+.card-hidden {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+/* Respect people who turn animations off in their device settings */
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+  .card-hidden {
+    transform: none;
+  }
 }
 
 /* === RESPONSIVE BREAKPOINTS === */
 
- /* === TABLET 950px+ (MY HONOR TABLET IS 1143PX WIDE === */
- /* === SCREENS 950px OR LARGER IN WIDTH ===*/
+/* === TABLET: screens 950px or wider === */
 @media (min-width: 950px) {
 
-.tempory-wrapper {
-  width: 70%;
-}
+  .card-info-wrapper {
+  gap: 2rem;
+  padding: 8px 16px;
+  }
+
+  .text-wrapper { /* width of text in card */
+    width: 440px;
+    height: auto;
+  }
+
+  .membership-image {
+  width: 440px; /* width of image in card */
+  height: auto;
+  }
 }
 
- /* === LAPTOP 1200px+) === */
- /* === SCREENS 1200px OR LARGER IN WIDTH ===*/
+/* === LAPTOP: screens 1200px or wider === */
 @media (min-width: 1200px) {
 
-.tempory-wrapper {
-  width: 65%;
-}
+  .card-text-1 {
+    font-size: 1.2rem;
+  }
+
+  .card-info-wrapper {
+  gap: 2rem;
+  padding: 8px 40px;
+  }
+
+  .text-wrapper {
+  width: 650px; /* width of text in card */
+  height: auto;
+  }
+
+  .membership-image {
+  width: 650px; /* width of image in card */
+  height: auto;
+  }
+
 }
 
-/* === LARGE DESKTOP HERE (1750px+) === */
-/* === screens 1750px or larger in width ===*/
+/* === LARGE DESKTOP: screens 1750px or wider === */
 @media (min-width: 1750px) {
 
-.tempory-wrapper {
-  width: 60%;
 }
-
-}
-
