@@ -1,7 +1,7 @@
 /* === Mobile-First design (code for smaller screens first) === */
 /* === TEMPLATE CSS - Common styles for all pages based on template.html === */
 
-/* === This file has had a lot of checks by Claude, December 2026 === */
+/* === This file has had a lot of checks by Claude, December 22nd 2026 === */
 
 /* h1, h2 and p colours are set here and not in base.css */
 /* h1, h2 and p sizes are set in base.css */
@@ -70,10 +70,11 @@ main {
   border-radius: 20px;
 }
 
+/* box-sizing: border-box tells the browser */
+/* to include an element's padding and border inside its specified width and height */
 .text-wrapper {
   display: flex;
-  width: 315px; /* width of text in card */
-  width: min(315px, 82vw); /*Small phones: the fixed 315px widths can overflow narrow screens.*/
+  width: min(315px, 98%); /*Small phones: the fixed 315px widths can overflow narrow screens.*/
   box-sizing: border-box;
   height: auto;
   flex-direction: column;
@@ -94,8 +95,7 @@ main {
 }
 
 .party-image {
-  width: 315px; /* width of image same as text in card */
-  width: min(315px, 82vw); /*Small phones: the fixed 315px widths can overflow narrow screens.*/
+  width: min(315px, 98%); /*Small phones: the fixed 315px widths can overflow narrow screens.*/
   box-sizing: border-box;
   height: auto;
   padding: 8px;

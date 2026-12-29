@@ -1,12 +1,13 @@
 /* === Mobile-First design (code for smaller screens first) === */
 /* === TEMPLATE CSS - Common styles for all pages based on template.html === */
 
-/* === This file has had a lot of checks by Claude, December 2026 === */
+/* === This file has had a lot of checks by Claude, December 29th 2026 === */
 
 /* h1, h2 and p colours are set here and not in base.css */
 /* h1, h2 and p sizes are set in base.css */
 h1, h2 {
   color: red; /* default colour if none is set elsewhere */
+  margin-top: 5px;
 }
 
 html, body {
@@ -39,7 +40,7 @@ main {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 1rem;
+  gap: 1.5rem;
   width: 98%;
   margin: 20px auto; /* center the section */
 }
@@ -49,37 +50,45 @@ main {
    .card-hidden = ONLY the "not shown yet" state (JS removes it on scroll) */
 .card {
   display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
+  flex-direction: column;
+  width: 100%;
   align-items: center;
   transition: opacity 0.6s ease, transform 0.6s ease;
 }
-.card-info-wrapper { /* card outer border */
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 1rem;
-  padding:15px;
-}
+
 
 .text-wrapper {
   display: flex;
-  width: 315px; /* width of text in card */
-  width: min(315px, 82vw); /*Small phones: the fixed 315px widths can overflow narrow screens.*/
+  flex-direction: column;
+  align-items: center;
+  width: 80%; /* width of text in card */
   box-sizing: border-box;
   height: auto;
-  flex-direction: column;
-  justify-content: center;
   align-items: left;
-  box-shadow:10px 10px 5px 0px;
+  background-color: #e5edf0;
+  box-shadow:6px 6px 5px 0px;
+
+}
+
+.text-wrapper-row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 80%;
+  box-sizing: border-box;
+  height: auto;
+  align-items: left;
+  background-color: #e5edf0;
+  box-shadow:6px 6px 5px 0px;
 
 }
 
 .card-text-1 {
   font-size: 1.1rem;
-  line-height: 1.6;
+  line-height: 1.5;
   font-family: Georgia, 'Times New Roman', Times, serif;
   font-weight: bold;
   text-align: left;
@@ -87,10 +96,22 @@ main {
 }
 .text-1-red {
   padding-left: 6px;
+  align-self: flex-start;
+}
+/* box-sizing: border-box tells the browser */
+/* to include an element's padding and border inside its specified width and height */
+.text-1-and-h2-wrapper {
+  width: min(315px, 100%); /* width of the 3 boxes text in card */
+  min-height: 270px;
+  box-sizing: border-box;
+  margin: 10px;
+  border-color: gray;
+  border-style: solid;
+  border-width: 1px;
 }
 
 .membership-image {
-  width: 315px; /* width of image same as text in card */
+  width: 80%; /* width of image */
   width: min(315px, 82vw); /*Small phones: the fixed 315px widths can overflow narrow screens.*/
   box-sizing: border-box;
   height: auto;
@@ -114,22 +135,33 @@ main {
 
 /* === RESPONSIVE BREAKPOINTS === */
 
+/* === SMALL TABLET: screens 600px or wider === */
+@media (min-width: 600px) {
+
+  .membership-image {
+    width: min(500px, 90%);
+  }
+}
+
 /* === TABLET: screens 950px or wider === */
 @media (min-width: 950px) {
 
-  .card-info-wrapper {
-  gap: 2rem;
-  padding: 8px 16px;
+  .section1 {
+    gap: 2.5rem;
   }
 
   .text-wrapper { /* width of text in card */
-    width: 440px;
+    width: 80%;
     height: auto;
+  }
+  .text-1-and-h2-wrapper {
+   width: 340px;
+   min-height: 325px;
   }
 
   .membership-image {
-  width: 440px; /* width of image in card */
-  height: auto;
+   width: min(800px, 70%); /* width of image in card */
+   height: auto;
   }
 }
 
@@ -140,19 +172,19 @@ main {
     font-size: 1.2rem;
   }
 
-  .card-info-wrapper {
-  gap: 2rem;
-  padding: 8px 40px;
+  .text-wrapper {
+  width: 80%; /* width of text in card */
+  height: auto;
   }
 
-  .text-wrapper {
-  width: 650px; /* width of text in card */
-  height: auto;
+  .text-1-and-h2-wrapper {
+   width: 360px;
+   min-height: 325px;
   }
 
   .membership-image {
-  width: 650px; /* width of image in card */
-  height: auto;
+   width: min(1000px, 70%); /* width of image in card */
+   height: auto;
   }
 
 }
