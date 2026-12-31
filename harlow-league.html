@@ -14,7 +14,6 @@
   <link rel="stylesheet" href="styles/base.css">
   <link rel="stylesheet" href="styles/navbar.css">
   <link rel="stylesheet" href="styles/footer.css">
-  <link rel="stylesheet" href="styles/design-credit.css"> <!-- my name and contact email -->
   <link rel="stylesheet" href="styles/harlow-league.css">
 
   <!-- JavaScript files -->
@@ -22,8 +21,8 @@
   <script src="js/navbar.js" defer></script>
   <script src="js/footer-modal.js" defer></script>
   
-  <!-- Scroll-reveal: fades each card in the first time it enters the screen -->
-  <script src="js/scroll-reveal.js" defer></script>
+  <!-- js search for cards and fade them in when they enter the screen -->
+  <script src="js/find-hide-reveal-card.js" defer></script>
 </head>
 
 <body>
@@ -40,8 +39,8 @@
       <img class="harlow-league-logo" src="images/competition-images/harlow-league-logo.avif" alt="Harlow League Logo">
 
       <!-- Card Harlow League 1-->
-      <!-- card-hidden class is used to fade in the card when it enters the screen -->
-      <div class="card card-hidden"> <!-- 2 classes: card and card-hidden -->
+      <!-- card class is used to fade in the card when it enters the screen -->
+      <div class="card">
         <div class="entry-form-wrapper">
           <h2 class="card-heading">At Batts we host numerous matches for the Harlow Table Tennis League.</h2>
           <p class="card-text-entry-form">The league centres on Harlow but extends to surrounds eg: East to Lavers village and North to Bishop's Stortford. In the past teams played from the South to Epping and the West to Broxbourne.

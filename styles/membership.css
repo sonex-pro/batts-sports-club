@@ -178,11 +178,6 @@ main {
     font-size: 1.2rem;
   }
 
-  .text-wrapper {
-  width: 80%; /* width of text in card */
-  height: auto;
-  }
-
   .text-1-and-h2-wrapper {
    width: 360px;
    min-height: 325px;

@@ -113,6 +113,7 @@ main {
 .card-hidden {
   opacity: 0;
   transform: translateY(20px);
+  transition: none;
 }
 
 /* Respect people who turn animations off in their device settings */
