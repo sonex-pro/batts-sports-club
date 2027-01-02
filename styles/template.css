@@ -56,6 +56,13 @@ body {
 }
 
 /* === RESPONSIVE BREAKPOINTS === */
+/* === RESPONSIVE BREAKPOINTS === */
+
+/* === SMALL TABLET: screens 600px or wider === */
+/* ==This size is not used very much */
+@media (min-width: 600px) {
+
+}
 
  /* === TABLET 950px+ (MY HONOR TABLET IS 1143PX WIDE === */
  /* === SCREENS 950px OR LARGER IN WIDTH ===*/

@@ -1,5 +1,5 @@
 /* === Mobile-First design (code for smaller screens first) === */
-/* === TEMPLATE CSS - Common styles for all pages based on template.html === */
+/* This file was last checked by Claude, January 2nd 2027 */
 
 /* h1, h2 and p colours are set here and not in base.css */
 /* h1, h2 and p sizes are set in base.css */
@@ -86,7 +86,7 @@ main {
   box-shadow:10px 10px 5px 0px;
 }
 .card-text-1 {
-  width: 315px; /* width of the info card */
+  width: min(315px, 98%); /*Small phones: the fixed 315px widths can overflow narrow screens.*/
   height: auto;
   font-size: 1.1rem;
   line-height: 1.6;
@@ -94,7 +94,7 @@ main {
   padding:6px;
 }
 .card-text-2 {
-  width: 315px; /* width of the info card */
+  width: min(315px, 98%); /*Small phones: the fixed 315px widths can overflow narrow screens.*/
   height: auto;
   font-size: 1.1rem;
   line-height: 1.6;
@@ -103,7 +103,8 @@ main {
 }
 .entry-form-wrapper {
   padding: 8px;
-  width: 315px; /* width of the entry form card */
+  width: min(315px, 85vw); /* 315px on wide screens, 85% viewport width on smaller screens */
+  box-sizing: border-box;
   height: auto;
   display: flex;
   flex-direction: column;
@@ -112,7 +113,7 @@ main {
   border: 2px solid #000000;
   border-radius: 5px;
   box-shadow:10px 10px 5px 0px;
-} 
+}
 .card-text-entry-form {
   font-size: 1.1rem;
   line-height: 1.6;
@@ -166,32 +167,42 @@ main {
 
 /* === RESPONSIVE BREAKPOINTS === */
 
+/* === SMALL TABLET: screens 600px or wider === */
+/* ==This size is not used very much */
+@media (min-width: 600px) {
+  .card-text-1 {
+  width: min(550px, 85vw); /* 550px on wide screens, 85% viewport width on smaller screens */
+  height: auto;
+  }
+}
+
+
 /* === TABLET: screens 950px or wider === */
 @media (min-width: 950px) {
-    .card-text-1 {
+  .card-text-1 {
   width: 550px; /* width of the info card */
   height: auto;
   }
-  .vetts-rating-image { /*image width*/  
+  .vetts-rating-image { /*image width*/
    width: 900px;
    height: auto;
   }
 
   .card-text-2 {
-  width: 550px; /* width of the info card */
-  height: auto;
+   width: 550px; /* width of the info card */
+   height: auto;
   }
 
   .entry-form-wrapper {
-  width: 385px; /* width of the entry form card */
-  height: auto;
+   width: 385px; /* width of the entry form card */
+   height: auto;
   }
 }
 
 /* === LAPTOP: screens 1200px or wider === */
 @media (min-width: 1200px) {
   .vetts-rating-image { /*image width*/  
-   width: 1200px;
+   width: min(1200px, 96%);
    height: auto;
   }
 }
