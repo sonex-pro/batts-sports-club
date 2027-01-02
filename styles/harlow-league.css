@@ -44,8 +44,9 @@ main {
   padding: 6px;
 }
 .harlow-league-logo {
-  width: 96%; /*image width*/
+  width: 100px; /*image width*/
   margin: 0 auto;
+  padding: 5px;
 }
 
 /* === CARDS ===
@@ -53,10 +54,20 @@ main {
    .card-hidden = ONLY the "not shown yet" state (JS removes it on scroll) */
 
 .card-heading {
-  padding-top: 20px;
+  width: 50%;
+  margin: 20px 0px 0px 6px;
   color: #ffffff;
   font-weight: bold;
   text-align: center;
+  border: 2px solid yellow;
+  border-radius: 5px;
+  padding: 5px;
+}
+.card-heading-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1rem;
 }
 .card {
   padding: 0.5rem;
@@ -128,6 +139,15 @@ main {
 
 /* === RESPONSIVE BREAKPOINTS === */
 
+/* === SMALL TABLET: screens 600px or wider === */
+/* ==This size is not used very much */
+@media (min-width: 600px) {
+  .harlow-league-logo {
+    width: 120px; /*image width*/
+  }
+
+}
+
 /* === TABLET: screens 950px or wider === */
 @media (min-width: 950px) {
 
@@ -136,7 +156,7 @@ main {
    height: auto;
   }
    .harlow-league-logo {
-   width: 30%; /*image width*/
+   width: 130px; /*image width*/
   }
 }
 
@@ -148,7 +168,7 @@ main {
    height: auto;
   }
   .harlow-league-logo {
-   width: 400px; /*image width*/
+   width: 150px; /*image width*/
   }
 }
 
